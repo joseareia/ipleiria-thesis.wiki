@@ -21,9 +21,9 @@ To use this template locally, ensure the following dependencies are installed to
     - On Debian-based systems, install with: `sudo apt install fonts-texgyre`.
 
 ### Tools
-- `Rubber` and `inotify-tools` (Optional): Needed for automated compilation. Install with: `sudo apt install rubber inotify-tools`
-- `Make`: Required to run the build scripts. Install with: `sudo apt install make`
-- `Latexmk` (Optional): Used for automated compilation and argument parsing. Install with: `sudo apt install perl latexmk`
+- **Rubber** and **inotify-tools**: Needed for automated compilation. Install with: `sudo apt install rubber inotify-tools`
+- **Make**: Required to run the build scripts. Install with: `sudo apt install make`
+- **Latexmk**: Used for automated compilation and argument parsing. Install with: `sudo apt install perl latexmk`
 
 ## Using a Remote Web Service
 The easiest and fastest way to use this template is through a remote web service. These platforms are user-friendly and eliminate the need to install any dependencies, making it simple to get started with this or any other LaTeX template. You can choose between the following services:
