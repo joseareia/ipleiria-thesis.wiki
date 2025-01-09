@@ -291,24 +291,20 @@ If you need to **display longer code that spans multiple pages**, use the `\begi
 \begin{longlisting}
 \begin{minted}{lisp}
 (defun factorial (n)
-  "Calculate the factorial of a number."
   (if (zerop n)
       (* n (factorial (1- n)))))
 
 (defun fibonacci (n)
-  "Calculate the nth Fibonacci number."
   (cond ((zerop n) 0)
         ((= n 1) 1)
         (t (+ (fibonacci (1- n)) (fibonacci (- n 2))))))
 
 (defun gcd (a b)
-  "Calculate the greatest common divisor of a and b."
   (if (zerop b)
       a
       (gcd b (mod a b))))
 
 (defun primes-up-to (limit)
-  "Return a list of all prime numbers up to LIMIT."
   (let ((primes '()))
     (loop for i from 2 to limit
           unless (some (lambda (p) (zerop (mod i p))) primes)
@@ -316,15 +312,14 @@ If you need to **display longer code that spans multiple pages**, use the `\begi
     (nreverse primes)))
 
 (defun example-function (x)
-  "An example function to demonstrate Lisp capabilities."
   (let ((result (list (factorial x)
                       (fibonacci x)
                       (gcd x 10)
                       (primes-up-to x))))
-    (format t "Factorial of ~A: ~A~%" x (factorial x))
-    (format t "Fibonacci of ~A: ~A~%" x (fibonacci x))
-    (format t "GCD of ~A and 10: ~A~%" x (gcd x 10))
-    (format t "Primes up to ~A: ~A~%" x (primes-up-to x))
+    ((factorial x))
+    ((fibonacci x))
+    ((gcd x 10))
+    ((primes-up-to x))
     result))
 
 (example-function 10)
