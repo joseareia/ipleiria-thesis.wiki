@@ -1,5 +1,5 @@
 <p align="left">
-    <img width="45%" src="https://github.com/joseareia/ipleiria-thesis/blob/master/Assets/05_Logo.png" alt="Logo">
+    <img width="50%" src="https://github.com/joseareia/ipleiria-thesis/blob/master/Assets/05_Logo.png" alt="Logo">
 </p>
 
 1. [What Is IPLeiria Thesis](#what-is-ipleiria-thesis)?
@@ -19,6 +19,8 @@ These frustrations motivated me to create a LaTeX template specifically designed
 2. **Aesthetics and Professionalism**: Maintaining a clean, polished, and professional design.
 3. **Customizability**: Providing flexibility to cater to a wide variety of needs.
 4. **User-Friendliness**: Making the template easy to use, especially for those new to LaTeX.
+
+And I hope this template can truly deliver on these principles.
 
 ## Where Should I Start?
 Getting started with this template is simple! You can access it online via [Overleaf](https://www.overleaf.com/latex/templates/polytechnic-university-of-leiria-thesis-template/tqgbrncfhwgt), providing a **hassle-free way to compile your project without the need to install any dependencies.**
