@@ -25,7 +25,7 @@ And I hope this template can truly deliver on these principles.
 ## Where Should I Start?
 Getting started with this template is simple! You can access it online via [Overleaf](https://www.overleaf.com/latex/templates/polytechnic-university-of-leiria-thesis-template/tqgbrncfhwgt), providing a **hassle-free way to compile your project without the need to install any dependencies.**
 
-If you prefer working locally, refer to the Getting Started page within this Wiki for detailed instructions.
+If you prefer working locally, refer to the [Setup and Usage Instructions](https://github.com/joseareia/ipleiria-thesis/wiki/Setup-and-Usage-Instructions) page within this Wiki for detailed instructions.
 
 For those new to LaTeX, check out the Short LaTeX Introduction in this Wiki to familiarize yourself with the basics.
 
