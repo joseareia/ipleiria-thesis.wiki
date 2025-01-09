@@ -27,7 +27,7 @@ Getting started with this template is simple! You can access it online via [Over
 
 If you prefer working locally, refer to the [Setup and Usage Instructions](https://github.com/joseareia/ipleiria-thesis/wiki/Setup-and-Usage-Instructions) page within this Wiki for detailed instructions.
 
-For those new to LaTeX, check out the Short LaTeX Introduction in this Wiki to familiarize yourself with the basics.
+For those new to LaTeX, check out the [Beginner's Guide to LaTeX](https://github.com/joseareia/ipleiria-thesis/wiki/Beginner%E2%80%99s-Guide-to-LaTeX) in this Wiki to familiarize yourself with the basics.
 
 ## Ran into a problem? Have a question? Missing a specific feature?
 If you encounter an issue, have a question, or want to suggest a feature, feel free to reach out via the [GitHub Issues](https://github.com/joseareia/ipleiria-thesis/issues) page. Your feedback is invaluable and helps improve the template!
