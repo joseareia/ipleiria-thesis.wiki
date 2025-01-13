@@ -53,12 +53,15 @@ To compile the project, you first need to install LaTeX on your system. Here’s
 - For Linux and Windows, install [TeX Live](https://www.tug.org/texlive/) or [MikTeX](https://miktex.org/).
 - For macOS, install [MacTeX](https://www.tug.org/mactex/).
 
-Once LaTeX is installed, you can compile the template using one of these methods:
+Once LaTeX is installed, you can compile the template using the following methods with the provided `Makefile`:
 
-- **Run the `Makefile`**: The `Makefile` in this project uses `Rubber` as the compiler.
-- **Use the `latexmk` configuration file**: This provides an alternative way to compile the document.
+- To compile the project with `rubber` (default option), run: `make`.
+- To compile the project with `latexmk`, run: `make TOOL=latexmk`.
+- To clean the directory for both compilation tools, run: `make clean`. However, if you want to use the specific clean process for each compilation tool, you can also run: `make TOOL=rubber clean` or `make TOOL=latexmk`.
 
-For details on the choice of `Rubber`, please refer to [this issue](https://github.com/joseareia/ipleiria-thesis/issues/3#issuecomment-2463429883).
+Please note that the `.latexmk` configuration file is already set up and should not be modified.
+
+For further details on the choice of `rubber`, please refer to [this issue](https://github.com/joseareia/ipleiria-thesis/issues/3#issuecomment-2463429883).
 
 >[!WARNING]
 >Installing TeX Live on any local service can take up to 30 minutes.
