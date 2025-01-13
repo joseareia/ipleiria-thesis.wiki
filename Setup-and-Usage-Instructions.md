@@ -64,7 +64,7 @@ Please note that the `.latexmk` configuration file is already set up and should 
 For further details on the choice of `rubber`, please refer to [this issue](https://github.com/joseareia/ipleiria-thesis/issues/3#issuecomment-2463429883).
 
 >[!WARNING]
->Installing TeX Live on any local service can take up to 30 minutes.
+>While **this template was developed under TeX Live 2024**, the current version ([v2.2.1](https://github.com/joseareia/ipleiria-thesis/releases/tag/v.2.2.1)) can compile with both TeX Live 2022 and 2023. However, we recommend updating to the 2024 version for smoother usage. Additionally, **installing TeX Live on a local machine may take up to 30 minutes.**
 
 ### Option 2: VSCode LaTeX Workshop with DevContainer
 
