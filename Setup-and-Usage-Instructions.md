@@ -57,7 +57,7 @@ Once LaTeX is installed, you can compile the template using the following method
 
 - To compile the project with `rubber` (default option), run: `make`.
 - To compile the project with `latexmk`, run: `make TOOL=latexmk`.
-- To clean the directory for both compilation tools, run: `make clean`. However, if you want to use the specific clean process for each compilation tool, you can also run: `make TOOL=rubber clean` or `make TOOL=latexmk`.
+- To clean the directory for both compilation tools, run: `make clean`. However, if you want to use the specific clean process for each compilation tool, you can also run: `make TOOL=rubber clean` or `make TOOL=latexmk clean`.
 
 Please note that the `.latexmk` configuration file is already set up and should not be modified.
 
