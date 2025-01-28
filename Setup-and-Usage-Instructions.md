@@ -55,16 +55,16 @@ To compile the project, you first need to install LaTeX on your system. Here’s
 
 Once LaTeX is installed, you can compile the template using the following methods with the provided `Makefile`:
 
-- To compile the project with `rubber` (default option), run: `make`.
-- To compile the project with `latexmk`, run: `make TOOL=latexmk`.
-- To clean the directory for both compilation tools, run: `make clean`. However, if you want to use the specific clean process for each compilation tool, you can also run: `make TOOL=rubber clean` or `make TOOL=latexmk clean`.
+- To compile the project with `latexmk` (default option), run: `make`.
+- To compile the project with `rubber`, run: `make TOOL=rubber`.
+- To clean the directory for both compilation tools, run: `make clean`. However, if you want to use the specific clean process for each compilation tool, you can also run: `make TOOL=latexmk clean` or `make TOOL=rubber clean`.
 
 Please note that the `.latexmk` configuration file is already set up and should not be modified.
 
 For further details on the choice of `rubber`, please refer to [this issue](https://github.com/joseareia/ipleiria-thesis/issues/3#issuecomment-2463429883).
 
 >[!WARNING]
->While **this template was developed under TeX Live 2024**, the current version ([v2.2.1](https://github.com/joseareia/ipleiria-thesis/releases/tag/v.2.2.1)) can compile with both TeX Live 2022 and 2023. However, we recommend updating to the 2024 version for smoother usage. Additionally, **installing TeX Live on a local machine may take up to 30 minutes.**
+>While **this template was developed under TeX Live 2024**, the [current version](https://github.com/joseareia/ipleiria-thesis/releases/latest) can compile with both TeX Live 2022 and 2023. However, we recommend updating to the 2024 version for smoother usage. Additionally, **installing TeX Live on a local machine may take up to 30 minutes.**
 
 ### Option 2: VSCode LaTeX Workshop with DevContainer
 
