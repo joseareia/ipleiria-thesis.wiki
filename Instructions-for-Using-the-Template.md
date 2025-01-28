@@ -32,6 +32,8 @@ The first thing you need to do is specify the options within the `IPLeiriaMain.t
 | **language=OPT** <br> `portuguese`, `english` | **Language preference selection.** <br> ⇨ _Default:_ `language=english` |
 | **chapterstyle=OPT** <br> `classic`, `modern`, `fancy` | **Selection of a cover design style.** <br> ⇨ _Default:_ `chapterstyle=classic` <br> _This option modifies the appearance of the chapter, including its title and numbering style._ |
 | **coverstyle=OPT** <br> `classic`, `bw` | **Choosing a style for the chapter.** <br> ⇨ _Default:_ `coverstyle=classic` <br> `classic` ⇨ _Put the cover on in the original red._ <br> `bw` ⇨ _Make the cover black and white._ |
+| **docstage=OPT** <br> `final`, `working` | **Choosing a stage for you document.** <br> ⇨ _Default:_ `docstage=final` <br> `final` ⇨ _Assumes this is the final version of the document._ <br> `working` ⇨ _It assumes the document is a work in progress (needs `\DocumentVersion{}`)._ |
+| **media=OPT** <br> `paper`, `screen` | **Project media type.** <br> ⇨ _Default:_ `media=paper` <br> `paper` ⇨ _The media is set to `paper`, so blank pages will appear between sections._ <br> `screen` ⇨ _Media is set to `screen`, so blank pages between sections are not necessary._ |
 
 ## Metadata Customisation
 While certain options, such as language and school, can be passed as arguments to the main class, other variables, like author and title, need to be manually defined. To accommodate a wide range of metadata options, a dedicated file is provided: `Metadata/Metadata.tex`. This file contains the metadata variables you can modify, with comments explaining each one and indicating whether it is mandatory for the document.
