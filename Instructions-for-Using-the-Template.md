@@ -31,10 +31,14 @@ The first thing you need to do is specify the options within the `IPLeiriaMain.t
 | **school=OPT** <br> `estg`, `esecs`, `esslei`, `esad`, `estm` | **Choosing a school and its corresponding logo.** <br> ⇨ _Default:_ `school=estg` <br> _This option only modifies the school name and the corresponding logo._ |
 | **language=OPT** <br> `portuguese`, `english` | **Language preference selection.** <br> ⇨ _Default:_ `language=english` |
 | **chapterstyle=OPT** <br> `classic`, `modern`, `fancy` | **Selection of a cover design style.** <br> ⇨ _Default:_ `chapterstyle=classic` <br> _This option modifies the appearance of the chapter, including its title and numbering style._ |
-| **coverstyle=OPT** <br> `classic`, `bw` | **Choosing a style for the chapter.** <br> ⇨ _Default:_ `coverstyle=classic` <br> `classic` ⇨ _Put the cover on in the original red._ <br> `bw` ⇨ _Make the cover black and white._ |
+| **coverstyle=OPT** <br> `classic`, `bw` | **Choosing a style for the chapter.** <br> ⇨ _Default:_ `coverstyle=bw` <br> `bw` ⇨ _Make the cover black and white._ <br> `classic` ⇨ _Put the cover on in the original red._ |
 | **docstage=OPT** <br> `final`, `working` | **Choosing a stage for you document.** <br> ⇨ _Default:_ `docstage=final` <br> `final` ⇨ _Assumes this is the final version of the document._ <br> `working` ⇨ _It assumes the document is a work in progress (requires `\DocumentVersion{}`)._ |
 | **media=OPT** <br> `paper`, `screen` | **Project media type.** <br> ⇨ _Default:_ `media=paper` <br> `paper` ⇨ _Blank pages will appear between sections._ <br> `screen` ⇨ _Blank pages will not appear between sections._ |
-| **colour=OPT** <br> `hexadecimal colour code` | **Main theme colour.** <br> ⇨ _Default:_ `colour=720000` <br> _This option requires a valid hexadecimal colour code. Refer to this [website](https://htmlcolorcodes.com/) to select a valid colour._ |
+| **linkcolor=OPT** <br> `color` | **Main theme color.** <br> ⇨ _Default:_ `linkcolor=black` <br> _This option requires a valid color name. Refer to the `xcolor` [manual](https://mirrors.up.pt/pub/CTAN/macros/latex/contrib/xcolor/xcolor.pdf#subsection.4.2) to select a valid color._ |
+
+>[!NOTE]
+>Although the default option for `linkcolor` is `black`, it is **highly advisable** to use `red!45!black` instead.<br>
+>The same applies to `coverstyle`, for which it is preferred to use the `classic` option.
 
 ## Metadata Customisation
 While certain options, such as language and school, can be passed as arguments to the main class, other variables, like author and title, need to be manually defined. To accommodate a wide range of metadata options, a dedicated file is provided: `Metadata/Metadata.tex`. This file contains the metadata variables you can modify, with comments explaining each one and indicating whether it is mandatory for the document.
