@@ -35,6 +35,8 @@ The first thing you need to do is specify the options within the `IPLeiriaMain.t
 | **docstage=OPT** <br> `final`, `working` | **Choosing a stage for you document.** <br> ⇨ _Default:_ `docstage=final` <br> `final` ⇨ _Assumes this is the final version of the document._ <br> `working` ⇨ _It assumes the document is a work in progress (requires `\DocumentVersion{}`)._ |
 | **media=OPT** <br> `paper`, `screen` | **Project media type.** <br> ⇨ _Default:_ `media=paper` <br> `paper` ⇨ _Blank pages will appear between sections._ <br> `screen` ⇨ _Blank pages will not appear between sections._ |
 | **linkcolor=OPT** <br> `color` | **Main theme color.** <br> ⇨ _Default:_ `linkcolor=black` <br> _This option requires a valid color name. Refer to the `xcolor` [manual](https://mirrors.up.pt/pub/CTAN/macros/latex/contrib/xcolor/xcolor.pdf#subsection.4.2) to select a valid color._ |
+| **bookprint=OPT** <br> `true`, `false` | **For book printing.** <br> ⇨ _Default:_ `bookprint=false` <br> _This option adds a binding margin on odd-numbered pages to allow for printing, as it increases the left margin._ |
+| **aiack=OPT** <br> `true`, `false` | **AI acknowledgement print.** <br> ⇨ _Default:_ `aiack=true` <br> _This option adds a section intended for the user to insert their acknowledgement of AI usage._ |
 
 >[!NOTE]
 >Although the default option for `linkcolor` is `black`, it is **highly advisable** to use `red!45!black` instead.<br>
@@ -63,6 +65,15 @@ If you wish to omit a variable, simply comment it out. Below is a table listing 
 | Second author identification | `\GetSecondAuthorNumber` | - |
 | Third author name | `\GetThirdAuthor` | - |
 | Third author identification | `\GetThirdAuthorNumber` | - |
+| Supervisor name | `\GetSupervisor` | :white_check_mark: |
+| Supervisor e-mail | `\GetSupervisorMail` | :white_check_mark: |
+| Supervisor title and affiliation | `\GetSupervisorTitle` | :white_check_mark: |
+| Co-supervisor name | `\GetCoSupervisor` | - |
+| Co-supervisor e-mail | `\GetCoSupervisorMail` | - |
+| Co-supervisor title and affiliation | `\GetCoSupervisorTitle` | - |
+| Second co-supervisor name | `\GetSecCoSupervisor` | - |
+| Second co-supervisor e-mail | `\GetSecCoSupervisorMail` | - |
+| Second co-supervisor title and affiliation | `\GetSecCoSupervisorTitle` | - |
 
 ## Custom Commands
 Within this template, some custom commands are also available for your use. For example, if you are writing your thesis and want to add a to-do note, you can easily insert a block with the option `todo`, as follows: `\begin{block}[todo]`. This will insert a to-do block with a style similar to Markdown. Other available options are: `tip`, `warning`, and `note`. **Below is a visual example in Markdown for the `note` option.**
