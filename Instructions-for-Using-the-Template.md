@@ -34,13 +34,9 @@ The first thing you need to do is specify the options within the `IPLeiriaMain.t
 | **coverstyle=OPT** <br> `classic`, `bw` | **Choosing a style for the chapter.** <br> ⇨ _Default:_ `coverstyle=bw` <br> `bw` ⇨ _Make the cover black and white._ <br> `classic` ⇨ _Put the cover on in the original red._ |
 | **docstage=OPT** <br> `final`, `working` | **Choosing a stage for you document.** <br> ⇨ _Default:_ `docstage=final` <br> `final` ⇨ _Assumes this is the final version of the document._ <br> `working` ⇨ _It assumes the document is a work in progress (requires `\DocumentVersion{}`)._ |
 | **media=OPT** <br> `paper`, `screen` | **Project media type.** <br> ⇨ _Default:_ `media=paper` <br> `paper` ⇨ _Blank pages will appear between sections._ <br> `screen` ⇨ _Blank pages will not appear between sections._ |
-| **linkcolor=OPT** <br> `color` | **Main theme color.** <br> ⇨ _Default:_ `linkcolor=black` <br> _This option requires a valid color name. Refer to the `xcolor` [manual](https://mirrors.up.pt/pub/CTAN/macros/latex/contrib/xcolor/xcolor.pdf#subsection.4.2) to select a valid color._ |
+| **linkcolor=OPT** <br> `color` | **Main theme color.** <br> ⇨ _Default:_ `linkcolor=red!45!black` <br> _This option requires a valid color name. Refer to the `xcolor` [manual](https://mirrors.up.pt/pub/CTAN/macros/latex/contrib/xcolor/xcolor.pdf#subsection.4.2) to select a valid color._ |
 | **bookprint=OPT** <br> `true`, `false` | **For book printing.** <br> ⇨ _Default:_ `bookprint=false` <br> _This option adds a binding margin on odd-numbered pages to allow for printing, as it increases the left margin._ |
 | **aiack=OPT** <br> `true`, `false` | **AI acknowledgement print.** <br> ⇨ _Default:_ `aiack=true` <br> _This option adds a section intended for the user to insert their acknowledgement of AI usage._ |
-
->[!NOTE]
->Although the default option for `linkcolor` is `black`, it is **highly advisable** to use `red!45!black` instead.<br>
->The same applies to `coverstyle`, for which it is preferred to use the `classic` option.
 
 ## Metadata Customisation
 While certain options, such as language and school, can be passed as arguments to the main class, other variables, like author and title, need to be manually defined. To accommodate a wide range of metadata options, a dedicated file is provided: `Metadata/Metadata.tex`. This file contains the metadata variables you can modify, with comments explaining each one and indicating whether it is mandatory for the document.
