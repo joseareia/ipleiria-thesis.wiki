@@ -14,11 +14,17 @@ To use this template locally, ensure the following dependencies are installed to
 
 ### Fonts
 - **Lato Font**: Required for document styling.
-    - On Debian-based systems, install with: `sudo apt install fonts-lato`.  
+    - On Debian-based systems, install with: `sudo apt install fonts-lato`.
+    - On macOS, install with: `brew install --cask font-lato`.
     - Alternatively, download it directly from [Google Fonts](https://fonts.google.com/specimen/Lato?query=lato).
 
 - **Texgyre Fonts**: Essential for specific font styles.
     - On Debian-based systems, install with: `sudo apt install fonts-texgyre`.
+    - On macOS the font is usually installed if [MacTeX](https://www.tug.org/mactex/) is present. 
+
+>[!warning]
+> A common issue is that fonts are not detected during compilation, meaning `latexmk` fails to find them and interrupts the process.
+> To resolve this, run: `cp /usr/local/texlive/<CHANGE_TO_THE_YEAR_INSTALLED>/texmf-dist/fonts/opentype/public/tex-gyre/* ~/Library/Fonts/`.
 
 ### Tools
 - **Rubber** and **inotify-tools**: Needed for automated compilation. Install with: `sudo apt install rubber inotify-tools`
